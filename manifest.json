@@ -1,1 +1,5 @@
-{"version": 1, "bin": "", "note": ""}
+{
+  "version": 2,
+  "bin": "https://raw.githubusercontent.com/yashmishra2006/memory-clock-ota/main/firmware-v2.bin",
+  "note": ""
+}
