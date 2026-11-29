@@ -1,5 +1,5 @@
 {
-  "version": 3,
-  "bin": "https://raw.githubusercontent.com/yashmishra2006/memory-clock-ota/main/firmware-v3.bin",
+  "version": 4,
+  "bin": "https://raw.githubusercontent.com/yashmishra2006/memory-clock-ota/main/firmware-v4.bin",
   "note": ""
 }
